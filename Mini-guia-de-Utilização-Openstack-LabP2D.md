@@ -2,8 +2,6 @@
 
 Este é um guia prático de utilização do Openstack, com base na instalação do LabP2D, versão 2019/2.
 
-![LabP2D Logo](https://i.ibb.co/RYSNybK/logo-splash.png "Logo LabP2D Splash")
-
 ## Acessando a interface web
 
 ### Como acessar
