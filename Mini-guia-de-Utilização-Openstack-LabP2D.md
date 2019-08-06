@@ -22,6 +22,8 @@ Ao entrar, você verá a página de visão geral, nela você pode conferir os li
 
 No menu lateral estão vários menus e submenus que podem ser expandidos ou recolhidos. Este guia fará a cobertura do uso básico do Openstack, para isto utilizaremos os menus **Computação, Rede e Volumes**.
 
+![Menu Lateral](https://i.ibb.co/X4YV0Lc/Menu-Lateral.png)
+
 ## Criação e configuração da rede
 
 Ao utilizarmos uma nuvem computacional, estamos utilizando recursos em um DataCenter que está distante de nós, e todo o acesso aos recursos será feito via rede. Portanto é comum a infraestrutura de rede ser criada antes da definição das máquinas virtuais. Aqui veremos uma configuração básica de rede para utilizar a nuvem LabP2D.
