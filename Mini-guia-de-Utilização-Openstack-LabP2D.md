@@ -2,7 +2,7 @@
 
 Este é um guia prático de utilização do Openstack, com base na instalação do LabP2D, versão 2019/2.
 
-![LabP2D Logo](https://ibb.co/pbPQywT "Logo LabP2D Splash")
+![LabP2D Logo](https://i.ibb.co/RYSNybK/logo-splash.png "Logo LabP2D Splash")
 
 ## Acessando a interface web
 
@@ -10,7 +10,7 @@ Este é um guia prático de utilização do Openstack, com base na instalação 
 
 Para acessar a interface web, é necessário estar dentro da rede da UDESC Joinville, seja via computadores no campus ou via VPN. Para acessar basta acessar a URL [http://10.20.218.182](http://10.20.218.182/auth/login/?next=/). Você verá a nossa página de login:
 
-![Login Page](https://ibb.co/HqTfzF6)
+![Login Page](https://i.ibb.co/kX2s8Hj/Login.png)
 
 Faça o login com o usuário e senha fornecidos pela administração do LabP2D.
 
@@ -18,7 +18,7 @@ Faça o login com o usuário e senha fornecidos pela administração do LabP2D.
 
 Ao entrar, você verá a página de visão geral, nela você pode conferir os limites alocados para o seu projeto, e o quanto desses limites você está utilizando no momento.
 
-![Visão Geral](https://ibb.co/3dVD219)
+![Visão Geral](https://i.ibb.co/B3vXbL5/Vis-o-Geral.png)
 
 ### Menu Lateral
 
@@ -32,7 +32,7 @@ Ao utilizarmos uma nuvem computacional, estamos utilizando recursos em um DataCe
 
 A página de cadastro de redes pode ser acessada a partir do menu **Rede**, tanto na opção de **Topologia de Rede** quanto na opção **Redes**. Ao clicar no botão **Criar Rede**, a seguinte tela será aberta:
 
-![Criar Rede](https://ibb.co/7WQf8m0)
+![Criar Rede](https://i.ibb.co/FwXrNTd/Criar-Rede.png)
 
 Apesar do nome, o que é chamado de rede nesta tela é apenas uma unidade origanizadora. Isto é, posso criar dentro desta rede várias subredes que compartilhem certas características, e então criar outra rede posteriormente para subrede de outras características. Resumindo a rede é só um local para eu criar as minhas subredes. As informações solicitadas nesta tela são:
 
@@ -51,7 +51,7 @@ Ao clicar em avançar, podemos especificar os detalhes para a primeira sub-rede 
 **IP do Gateway:** Qual será o IP do gateway (roteador) para esta rede. O preenchimento é opcional. Recomendo deixar em branco, caso seja preenchido, você deve colocar o mesmo número quando criarmos o nosso roteador.
 **Desabilitar Gateway:** Desativa o uso de um gateway nesta subrede, neste guia deixaremos desmarcado.
 
-![Criação da subrede](https://ibb.co/g7Y5qcW)
+![Criação da subrede](https://i.ibb.co/MhdYwJ1/subrede.png)
 
 Clique em avançar
 
